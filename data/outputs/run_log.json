@@ -1,0 +1,42 @@
+[
+  {
+    "run_at": "2026-05-21T13:41:09.580813",
+    "status": "success",
+    "model_version": "v1.0",
+    "row_count": 96096,
+    "predicted_churn_rate": 0.9997,
+    "auc": null,
+    "alerts": [],
+    "error": null
+  },
+  {
+    "run_at": "2026-05-21T15:51:45.547546",
+    "status": "success",
+    "model_version": "v1.0",
+    "row_count": 96096,
+    "predicted_churn_rate": 0.9997,
+    "auc": null,
+    "alerts": [],
+    "error": null
+  },
+  {
+    "run_at": "2026-05-21T16:00:28.791180",
+    "status": "success",
+    "model_version": "v1.0",
+    "row_count": 96096,
+    "predicted_churn_rate": 0.9997,
+    "auc": null,
+    "alerts": [],
+    "error": null
+  },
+  {
+    "run_at": "2026-05-21T16:01:25.606649",
+    "status": "success",
+    "model_version": "v1.0",
+    "row_count": 96096,
+    "predicted_churn_rate": 0.9997,
+    "auc": null,
+    "alerts": [],
+    "error": null
+  }
+]

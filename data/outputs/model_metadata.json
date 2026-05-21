@@ -1,0 +1,16 @@
+{
+  "feature_cols": [
+    "total_payment_value",
+    "avg_payment_value",
+    "total_installments",
+    "avg_review_score",
+    "review_count",
+    "had_undelivered_order",
+    "had_carrier_issue",
+    "wrote_comment"
+  ],
+  "reference_date": "2018-10-18",
+  "review_null_fill": 0,
+  "payment_null_fill": 158.70878695402806,
+  "train_auc": 0.5926821892097323
+}
